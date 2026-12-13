@@ -247,8 +247,8 @@ importers:
         specifier: 5.3.0
         version: 5.3.0
       '@fontsource/silkscreen':
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 5.3.1
+        version: 5.3.1
       '@n4/engine':
         specifier: workspace:*
         version: link:../engine
@@ -436,8 +436,8 @@ packages:
   '@fontsource/geist-pixel@5.3.0':
     resolution: {integrity: sha512-lno6MaxiPlE8ex9T8GMXvU9ZzGBdt1GSQ7ub00RMrhd7SUs9Qy/L6f3sLwzs1F7YcwAZiIa8pxW5dIqZz3zgCg==}
 
-  '@fontsource/silkscreen@5.3.0':
-    resolution: {integrity: sha512-M1NQ3LQH0LFNvyFPd/piHEGMImPPtpLglNnLC6Vdcq9kL0jNIOtTQmksAWCc4enbDnw1OnIpZtjNEfRqYm/QmA==}
+  '@fontsource/silkscreen@5.3.1':
+    resolution: {integrity: sha512-NsQhXTDd00V2kmK4QdQs5SQBg6zM2aUM67yp5V2fBAiE95yYO5yR7WMJj7rC/N5tyCesZdzJBzWvcQcgvxFGXw==}
 
   '@isaacs/nonrecursive-glob-match@1.0.3':
     resolution: {integrity: sha512-SI7kyKHq4XXDRozw+r9GlRZkia1ZkFrpLW98r2IC2Bpr8YkFGE3fvjzmxCG0x78A++69HmDNrDvSMYBZmHGpKA==}
@@ -1596,7 +1596,7 @@ snapshots:
 
   '@fontsource/geist-pixel@5.3.0': {}
 
-  '@fontsource/silkscreen@5.3.0': {}
+  '@fontsource/silkscreen@5.3.1': {}
 
   '@isaacs/nonrecursive-glob-match@1.0.3': {}
 
